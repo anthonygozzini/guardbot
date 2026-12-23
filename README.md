@@ -1,4 +1,6 @@
 # GuardBot ⚡ — pre-trade safety for agents & bots
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anthonygozzini-guardbot-6c9f9fdb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-anthonygozzini-guardbot-6c9f9fdb)
+
 
 <p align="center"><a href="https://glama.ai/mcp/servers/anthonygozzini/guardbot"><img src="https://glama.ai/mcp/servers/anthonygozzini/guardbot/badges/score.svg" alt="GuardBot MCP server — quality and maintenance score on Glama"></a></p>
 
